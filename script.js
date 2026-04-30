@@ -179,16 +179,14 @@
 // // tushirMassiv([1,2,3], 1) => [2, 3]
 // // tushirMassiv([1,2,3], 5) => []
 
-// 47. Ovozlar natijasi
-function ovozlar(ovozObj) {
-  return 
-}
+// // 47. Ovozlar natijasi
+// function ovozlar(ovozObj) {
+//   return 
+// }
 
 
 // // 48. Negativga o'girish
-// function negativ(son) {
-//   return son <= 0 ? son : -son;
-// }
+
 // // negativ(4)  => -4
 // // negativ(-4) => -4
 // // negativ(0)  => 0
